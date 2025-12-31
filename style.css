@@ -1,0 +1,2733 @@
+          #GROUP1 {
+                width: 374.99px;
+                height: 74px;
+            }
+            #IMAGE1,
+            #IMAGE1 > .ladi-image > .ladi-image-background {
+                width: 77.4511px;
+                height: 74px;
+            }
+            #IMAGE1,
+            #IMAGE1 > .ladi-image > .ladi-image-background,
+            #FORM2,
+            #FORM_ITEM5,
+            #SHAPE2,
+            #HEADLINE11,
+            #BOX2,
+            #IMAGE7 > .ladi-image > .ladi-image-background,
+            #IMAGE8 > .ladi-image > .ladi-image-background,
+            #IMAGE9 > .ladi-image > .ladi-image-background,
+            #IMAGE10 > .ladi-image > .ladi-image-background,
+            #IMAGE5 > .ladi-image > .ladi-image-background,
+            #IMAGE4 > .ladi-image > .ladi-image-background,
+            #IMAGE3 > .ladi-image > .ladi-image-background,
+            #IMAGE11 > .ladi-image > .ladi-image-background,
+            #IMAGE12,
+            #IMAGE12 > .ladi-image > .ladi-image-background,
+            #HEADLINE26,
+            #GROUP6,
+            #HEADLINE28,
+            #GROUP7,
+            #HEADLINE31,
+            #IMAGE14 > .ladi-image > .ladi-image-background,
+            #GROUP8,
+            #HEADLINE33,
+            #IMAGE15 > .ladi-image > .ladi-image-background,
+            #GROUP9,
+            #HEADLINE35,
+            #GROUP17,
+            #HEADLINE37,
+            #IMAGE16 > .ladi-image > .ladi-image-background,
+            #GROUP26,
+            #HEADLINE43,
+            #HEADLINE47,
+            #IMAGE19 > .ladi-image > .ladi-image-background,
+            #HEADLINE50,
+            #HEADLINE52,
+            #IMAGE20 > .ladi-image > .ladi-image-background,
+            #HEADLINE58,
+            #BOX5,
+            #BOX7,
+            #IMAGE23,
+            #IMAGE23 > .ladi-image > .ladi-image-background,
+            #IMAGE26,
+            #IMAGE26 > .ladi-image > .ladi-image-background,
+            #IMAGE27,
+            #IMAGE27 > .ladi-image > .ladi-image-background,
+            #IMAGE29,
+            #IMAGE29 > .ladi-image > .ladi-image-background,
+            #IMAGE30,
+            #IMAGE30 > .ladi-image > .ladi-image-background,
+            #IMAGE31,
+            #IMAGE31 > .ladi-image > .ladi-image-background,
+            #IMAGE34,
+            #IMAGE34 > .ladi-image > .ladi-image-background,
+            #GROUP90,
+            #IMAGE35,
+            #IMAGE35 > .ladi-image > .ladi-image-background,
+            #IMAGE38,
+            #IMAGE38 > .ladi-image > .ladi-image-background,
+            #IMAGE43,
+            #IMAGE43 > .ladi-image > .ladi-image-background,
+            #IMAGE44,
+            #IMAGE44 > .ladi-image > .ladi-image-background,
+            #IMAGE45,
+            #IMAGE45 > .ladi-image > .ladi-image-background,
+            #IMAGE46,
+            #IMAGE46 > .ladi-image > .ladi-image-background,
+            #BOX9 {
+                top: 0px;
+                left: 0px;
+            }
+            #IMAGE1 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/logo-20240117074043-hcv2i.png");
+            }
+            #HEADLINE3 {
+                width: 289px;
+                top: 16.6153px;
+                left: 85.9905px;
+            }
+            #HEADLINE3 > .ladi-headline {
+                font-size: 26px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(1, 118, 185);
+                letter-spacing: 0px;
+                text-align: left;
+                -webkit-text-stroke-width: 0px;
+            }
+            #HEADLINE3 > .ladi-headline:hover,
+            #HEADLINE5 > .ladi-headline:hover,
+            #HEADLINE6 > .ladi-headline:hover,
+            #HEADLINE7 > .ladi-headline:hover,
+            #HEADLINE8 > .ladi-headline:hover,
+            #HEADLINE9 > .ladi-headline:hover,
+            #HEADLINE10 > .ladi-headline:hover,
+            #HEADLINE11 > .ladi-headline:hover,
+            #HEADLINE12 > .ladi-headline:hover,
+            #HEADLINE13 > .ladi-headline:hover,
+            #HEADLINE60 > .ladi-headline:hover {
+                color: rgb(0, 74, 173);
+            }
+            #HEADLINE3 > .ladi-headline:hover,
+            #HEADLINE6 > .ladi-headline:hover,
+            #HEADLINE7 > .ladi-headline:hover,
+            #HEADLINE8 > .ladi-headline:hover,
+            #HEADLINE9 > .ladi-headline:hover,
+            #HEADLINE10 > .ladi-headline:hover,
+            #HEADLINE11 > .ladi-headline:hover,
+            #HEADLINE12 > .ladi-headline:hover,
+            #HEADLINE13 > .ladi-headline:hover {
+                transform: scale(1.1);
+                opacity: 1;
+                z-index: 2147483647;
+            }
+            #FORM2 > .ladi-form {
+                font-size: 12px;
+                line-height: 1.7;
+                color: rgb(0, 0, 0);
+                letter-spacing: 0px;
+                text-align: left;
+            }
+            #FORM2 .ladi-form .ladi-form-checkout-payment-item,
+            #FORM39 .ladi-form .ladi-form-checkout-payment-item {
+                --check-size: calc(12px * 1.5);
+                --width-quantity: calc(12px * 2.5 + 30px);
+            }
+            #FORM2 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item span[data-checked="false"],
+            #FORM2 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item .ladi-editing,
+            #FORM2 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item .ladi-editing::placeholder,
+            #FORM2 .ladi-form .ladi-survey-option .ladi-survey-option-label,
+            #FORM2 .ladi-form-item .ladi-form-control::placeholder,
+            #FORM2 .ladi-form-item select.ladi-form-control[data-selected=""],
+            #FORM2 .ladi-form-checkout-payment-quantity input,
+            #FORM39 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item span[data-checked="false"],
+            #FORM39 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item .ladi-editing,
+            #FORM39 .ladi-form .ladi-form-item.ladi-form-checkbox .ladi-form-checkbox-item .ladi-editing::placeholder,
+            #FORM39 .ladi-form .ladi-survey-option .ladi-survey-option-label,
+            #FORM39 .ladi-form-item .ladi-form-control::placeholder,
+            #FORM39 .ladi-form-item select.ladi-form-control[data-selected=""],
+            #FORM39 .ladi-form-checkout-payment-quantity input {
+                color: rgb(0, 0, 0);
+            }
+            #FORM2 .ladi-form-item {
+                padding-left: 7px;
+                padding-right: 7px;
+            }
+            #FORM2 .ladi-form-item.otp-countdown:before {
+                right: 12px;
+            }
+            #FORM2 .ladi-form-item.ladi-form-checkbox {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+            #FORM2 .ladi-form [data-form-checkout-item="product"] .ladi-form-checkout-payment-check.multiple.checked:before,
+            #FORM2 .ladi-form [data-form-checkout-item="product"] .ladi-form-checkout-payment-check:not(.multiple).checked:before,
+            #FORM2 .ladi-form [data-form-checkout-item="payment"] .ladi-form-checkout-payment-check.checked:before,
+            #FORM2 .ladi-form [data-form-checkout-item="fee_shipping"] .ladi-form-checkout-payment-check.checked:before,
+            #FORM2 .ladi-form-item-container .ladi-form-quantity .button,
+            #FORM2 .ladi-form [data-form-checkout-item="coupon_code"] .content-discount-block .placeholder i,
+            #FORM2 .ladi-form-checkout-payment-quantity .up:before,
+            #FORM2 .ladi-form-checkout-payment-quantity .down:before,
+            #FORM2 [data-form-checkout-item="payment"] .ladi-form-item .ladi-form-checkout-payment-content div:before,
+            #BUTTON2 > .ladi-button > .ladi-button-background,
+            #FORM39 .ladi-form [data-form-checkout-item="product"] .ladi-form-checkout-payment-check.multiple.checked:before,
+            #FORM39 .ladi-form [data-form-checkout-item="product"] .ladi-form-checkout-payment-check:not(.multiple).checked:before,
+            #FORM39 .ladi-form [data-form-checkout-item="payment"] .ladi-form-checkout-payment-check.checked:before,
+            #FORM39 .ladi-form [data-form-checkout-item="fee_shipping"] .ladi-form-checkout-payment-check.checked:before,
+            #FORM39 .ladi-form-checkout-payment-quantity .up:before,
+            #FORM39 .ladi-form-checkout-payment-quantity .down:before,
+            #FORM39 [data-form-checkout-item="payment"] .ladi-form-item .ladi-form-checkout-payment-content div:before,
+            #BOX7 > .ladi-box {
+                background-color: rgb(0, 0, 0);
+            }
+            #FORM2 .ladi-form-item .ladi-form-control-select {
+                text-align-last: left;
+            }
+            #FORM2 .ladi-survey-option,
+            #FORM39 .ladi-survey-option {
+                text-align: left;
+            }
+            #FORM2 .ladi-form-item-container,
+            #FORM2 .ladi-form-checkout-box,
+            #FORM2 .ladi-form-checkout-bump-offer-product,
+            #FORM2 .ladi-form-label-container .ladi-form-label-item {
+                border-width: 2px;
+                border-radius: 11px;
+                border-style: solid;
+                border-color: rgb(0, 0, 0);
+            }
+            #FORM2 .ladi-form-item-container .ladi-form-item.ladi-form-quantity {
+                width: calc(100% + 2px);
+            }
+            #FORM2 .ladi-form [data-form-checkout-item="total_price"] .space,
+            #FORM2 .ladi-form-checkout-payment-quantity input {
+                border-color: rgb(0, 0, 0);
+            }
+            #FORM2 .ladi-form-item-background,
+            #FORM39 .ladi-form-item-background {
+                border-radius: 9px;
+            }
+            #FORM2 .ladi-form-item-background {
+                background-color: rgb(236, 235, 235);
+            }
+            #BUTTON2,
+            #IMAGE6,
+            #IMAGE13 > .ladi-image > .ladi-image-background,
+            #HEADLINE54,
+            #HEADLINE56,
+            #HEADLINE59,
+            #FORM_ITEM8,
+            #HEADLINE64 {
+                top: 0px;
+            }
+            #BUTTON2 {
+                display: none !important;
+            }
+            #BUTTON2 > .ladi-button:hover,
+            #BUTTON_TEXT2 > .ladi-headline:hover,
+            #BOX1 > .ladi-box:hover,
+            #SHAPE5:hover > .ladi-shape,
+            #BOX2 > .ladi-box:hover,
+            #HEADLINE18 > .ladi-headline:hover,
+            #HEADLINE14 > .ladi-headline:hover,
+            #HEADLINE15 > .ladi-headline:hover,
+            #HEADLINE16 > .ladi-headline:hover,
+            #HEADLINE20 > .ladi-headline:hover,
+            #HEADLINE19 > .ladi-headline:hover,
+            #HEADLINE21 > .ladi-headline:hover,
+            #HEADLINE22 > .ladi-headline:hover,
+            #HEADLINE24 > .ladi-headline:hover,
+            #HEADLINE25 > .ladi-headline:hover,
+            #HEADLINE26 > .ladi-headline:hover,
+            #HEADLINE27 > .ladi-headline:hover,
+            #HEADLINE28 > .ladi-headline:hover,
+            #HEADLINE29 > .ladi-headline:hover,
+            #HEADLINE31 > .ladi-headline:hover,
+            #HEADLINE32 > .ladi-headline:hover,
+            #HEADLINE33 > .ladi-headline:hover,
+            #HEADLINE34 > .ladi-headline:hover,
+            #HEADLINE35 > .ladi-headline:hover,
+            #HEADLINE36 > .ladi-headline:hover,
+            #HEADLINE37 > .ladi-headline:hover,
+            #HEADLINE38 > .ladi-headline:hover,
+            #HEADLINE43 > .ladi-headline:hover,
+            #HEADLINE44 > .ladi-headline:hover,
+            #HEADLINE48 > .ladi-headline:hover,
+            #HEADLINE47 > .ladi-headline:hover,
+            #HEADLINE49 > .ladi-headline:hover,
+            #HEADLINE50 > .ladi-headline:hover,
+            #HEADLINE51 > .ladi-headline:hover,
+            #HEADLINE52 > .ladi-headline:hover,
+            #HEADLINE53 > .ladi-headline:hover,
+            #HEADLINE54 > .ladi-headline:hover,
+            #HEADLINE55 > .ladi-headline:hover,
+            #HEADLINE56 > .ladi-headline:hover,
+            #HEADLINE58 > .ladi-headline:hover,
+            #HEADLINE59 > .ladi-headline:hover,
+            #BOX5 > .ladi-box:hover,
+            #HEADLINE60 > .ladi-headline:hover,
+            #BUTTON4 > .ladi-button:hover,
+            #BUTTON_TEXT40 > .ladi-headline:hover,
+            #HEADLINE64 > .ladi-headline:hover,
+            #HEADLINE63 > .ladi-headline:hover,
+            #BOX7 > .ladi-box:hover,
+            #HEADLINE67 > .ladi-headline:hover,
+            #HEADLINE68 > .ladi-headline:hover,
+            #HEADLINE69 > .ladi-headline:hover,
+            #HEADLINE71 > .ladi-headline:hover,
+            #IMAGE26:hover > .ladi-image,
+            #HEADLINE76 > .ladi-headline:hover,
+            #HEADLINE77 > .ladi-headline:hover,
+            #HEADLINE78 > .ladi-headline:hover,
+            #SHAPE9:hover > .ladi-shape,
+            #HEADLINE79 > .ladi-headline:hover,
+            #IMAGE27:hover > .ladi-image,
+            #HEADLINE81 > .ladi-headline:hover,
+            #HEADLINE82 > .ladi-headline:hover,
+            #HEADLINE83 > .ladi-headline:hover,
+            #SHAPE10:hover > .ladi-shape,
+            #HEADLINE84 > .ladi-headline:hover,
+            #IMAGE29:hover > .ladi-image,
+            #HEADLINE89 > .ladi-headline:hover,
+            #HEADLINE90 > .ladi-headline:hover,
+            #HEADLINE91 > .ladi-headline:hover,
+            #SHAPE12:hover > .ladi-shape,
+            #HEADLINE92 > .ladi-headline:hover,
+            #IMAGE30:hover > .ladi-image,
+            #HEADLINE93 > .ladi-headline:hover,
+            #HEADLINE94 > .ladi-headline:hover,
+            #HEADLINE95 > .ladi-headline:hover,
+            #SHAPE13:hover > .ladi-shape,
+            #HEADLINE96 > .ladi-headline:hover,
+            #IMAGE31:hover > .ladi-image,
+            #HEADLINE97 > .ladi-headline:hover,
+            #HEADLINE98 > .ladi-headline:hover,
+            #HEADLINE99 > .ladi-headline:hover,
+            #SHAPE14:hover > .ladi-shape,
+            #HEADLINE100 > .ladi-headline:hover,
+            #IMAGE34:hover > .ladi-image,
+            #HEADLINE109 > .ladi-headline:hover,
+            #HEADLINE110 > .ladi-headline:hover,
+            #HEADLINE111 > .ladi-headline:hover,
+            #SHAPE17:hover > .ladi-shape,
+            #HEADLINE112 > .ladi-headline:hover,
+            #IMAGE35:hover > .ladi-image,
+            #HEADLINE113 > .ladi-headline:hover,
+            #HEADLINE114 > .ladi-headline:hover,
+            #HEADLINE115 > .ladi-headline:hover,
+            #SHAPE18:hover > .ladi-shape,
+            #HEADLINE116 > .ladi-headline:hover,
+            #IMAGE38:hover > .ladi-image,
+            #HEADLINE125 > .ladi-headline:hover,
+            #HEADLINE126 > .ladi-headline:hover,
+            #HEADLINE127 > .ladi-headline:hover,
+            #SHAPE21:hover > .ladi-shape,
+            #HEADLINE128 > .ladi-headline:hover,
+            #IMAGE43:hover > .ladi-image,
+            #HEADLINE145 > .ladi-headline:hover,
+            #HEADLINE146 > .ladi-headline:hover,
+            #HEADLINE147 > .ladi-headline:hover,
+            #SHAPE26:hover > .ladi-shape,
+            #HEADLINE148 > .ladi-headline:hover,
+            #IMAGE44:hover > .ladi-image,
+            #HEADLINE149 > .ladi-headline:hover,
+            #HEADLINE150 > .ladi-headline:hover,
+            #HEADLINE151 > .ladi-headline:hover,
+            #SHAPE27:hover > .ladi-shape,
+            #HEADLINE152 > .ladi-headline:hover,
+            #IMAGE45:hover > .ladi-image,
+            #HEADLINE153 > .ladi-headline:hover,
+            #HEADLINE154 > .ladi-headline:hover,
+            #HEADLINE155 > .ladi-headline:hover,
+            #SHAPE28:hover > .ladi-shape,
+            #HEADLINE156 > .ladi-headline:hover,
+            #IMAGE46:hover > .ladi-image,
+            #HEADLINE157 > .ladi-headline:hover,
+            #HEADLINE158 > .ladi-headline:hover,
+            #HEADLINE159 > .ladi-headline:hover,
+            #SHAPE29:hover > .ladi-shape,
+            #HEADLINE160 > .ladi-headline:hover,
+            #HEADLINE161 > .ladi-headline:hover,
+            #BOX9 > .ladi-box:hover,
+            #HEADLINE162 > .ladi-headline:hover {
+                opacity: 1;
+            }
+            #BUTTON_TEXT2 {
+                width: 79px;
+            }
+            #BUTTON_TEXT2,
+            #HEADLINE27,
+            #LINE1,
+            #LINE4,
+            #LINE5,
+            #LINE6,
+            #LINE7,
+            #LINE12,
+            #LINE13,
+            #LINE14,
+            #LINE15,
+            #LINE16,
+            #FORM_ITEM12 {
+                left: 0px;
+            }
+            #BUTTON_TEXT2 > .ladi-headline {
+                font-size: 14px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(241, 243, 244);
+                text-align: center;
+            }
+            #SHAPE1 svg:last-child,
+            #SHAPE3 svg:last-child,
+            #SHAPE5 svg:last-child {
+                fill: rgb(1, 118, 185);
+            }
+            #SHAPE2 svg:last-child {
+                fill: rgb(0, 0, 0);
+            }
+            #HEADLINE5 > .ladi-headline {
+                font-size: 18px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(1, 118, 185);
+                text-align: left;
+            }
+            #HEADLINE5 > .ladi-headline:hover {
+                transform: scale(1.05);
+                opacity: 1;
+                z-index: 2147483647;
+            }
+            #BOX1 > .ladi-box,
+            #BOX2 > .ladi-box,
+            #BOX7 > .ladi-box {
+                border-radius: 0px;
+            }
+            #BOX1 > .ladi-box {
+                background-color: rgb(48, 166, 220);
+            }
+            #HEADLINE6,
+            #HEADLINE11 {
+                width: 58px;
+            }
+            #HEADLINE6 > .ladi-headline,
+            #HEADLINE7 > .ladi-headline,
+            #HEADLINE8 > .ladi-headline,
+            #HEADLINE9 > .ladi-headline,
+            #HEADLINE10 > .ladi-headline,
+            #HEADLINE11 > .ladi-headline,
+            #HEADLINE12 > .ladi-headline,
+            #HEADLINE13 > .ladi-headline {
+                font-size: 18px;
+                line-height: 1.6;
+                color: rgb(1, 118, 185);
+                text-align: left;
+            }
+            #HEADLINE7,
+            #HEADLINE9 {
+                width: 75px;
+            }
+            #HEADLINE8 {
+                width: 89px;
+            }
+            #HEADLINE10,
+            #HEADLINE25 {
+                width: 96px;
+            }
+            #GROUP22 {
+                width: 259px;
+                height: 29px;
+            }
+            #HEADLINE12,
+            #HEADLINE13 {
+                width: 68px;
+            }
+            #HEADLINE12 {
+                top: 0px;
+                left: 93px;
+            }
+            #HEADLINE13 {
+                top: 0px;
+                left: 191px;
+            }
+            #SHAPE3,
+            #SHAPE5 {
+                width: 12.1866px;
+                height: 22.5653px;
+            }
+            #SHAPE3 {
+                top: 0.217px;
+                left: 70.5px;
+            }
+            #SHAPE5 {
+                top: 0px;
+                left: 172.5px;
+            }
+            #BOX2 > .ladi-box,
+            #BOX5 > .ladi-box,
+            #FORM39 .ladi-form-item-background {
+                background-color: rgb(255, 255, 255);
+            }
+            #IMAGE6 {
+                width: 302.915px;
+            }
+            #IMAGE6 > .ladi-image > .ladi-image-background {
+                width: 306.131px;
+                top: 0px;
+                left: -1.70145px;
+            }
+            #HEADLINE18 > .ladi-headline {
+                font-size: 50px;
+                font-weight: bold;
+                line-height: 1.5;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #GROUP39 {
+                width: 204.843px;
+                height: 45px;
+            }
+            #IMAGE7,
+            #IMAGE7 > .ladi-image > .ladi-image-background,
+            #IMAGE8,
+            #IMAGE8 > .ladi-image > .ladi-image-background,
+            #IMAGE10,
+            #IMAGE10 > .ladi-image > .ladi-image-background {
+                width: 45px;
+                height: 45px;
+            }
+            #IMAGE7 {
+                top: 0px;
+                left: 159.843px;
+            }
+            #IMAGE7 > .ladi-image > .ladi-image-background {
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/social_li-20240117074052-o7vkm.png");
+            }
+            #IMAGE8 {
+                top: 0px;
+                left: 106px;
+            }
+            #IMAGE8 > .ladi-image > .ladi-image-background {
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/social_gp-20240117074052-2bknw.png");
+            }
+            #IMAGE9,
+            #IMAGE9 > .ladi-image > .ladi-image-background {
+                width: 40px;
+                height: 40px;
+            }
+            #IMAGE9 {
+                top: 3px;
+                left: 0px;
+            }
+            #IMAGE9 > .ladi-image > .ladi-image-background {
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/social_fb-20240117074052-dcrmd.png");
+            }
+            #IMAGE10 {
+                top: 0px;
+                left: 53px;
+            }
+            #IMAGE10 > .ladi-image > .ladi-image-background {
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/social_tw-20240117074052-r1baa.png");
+            }
+            #GROUP5 {
+                width: 364.687px;
+                height: 29px;
+            }
+            #IMAGE5,
+            #IMAGE5 > .ladi-image > .ladi-image-background {
+                width: 19.0286px;
+                height: 19.0286px;
+            }
+            #IMAGE5 {
+                top: 2.9857px;
+                left: 266px;
+            }
+            #IMAGE5 > .ladi-image > .ladi-image-background {
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/stat_talk-20240117074052-4cqkq.png");
+            }
+            #IMAGE4,
+            #IMAGE4 > .ladi-image > .ladi-image-background {
+                width: 24.0251px;
+                height: 24.0251px;
+            }
+            #IMAGE4 {
+                top: 0px;
+                left: 148.948px;
+            }
+            #IMAGE4 > .ladi-image > .ladi-image-background {
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/stat_eye-20240117074052-zcfr0.png");
+            }
+            #IMAGE3 {
+                width: 17.5234px;
+                height: 17.5234px;
+                top: 4.4731px;
+                left: 0px;
+            }
+            #IMAGE3 > .ladi-image > .ladi-image-background {
+                width: 17.6784px;
+                height: 17.5234px;
+                background-image: url("s350x350/5da6cb07a973800e7e31908d/stat_clock-20240117074052-vojgu.png");
+            }
+            #HEADLINE14 {
+                width: 99px;
+                top: 0px;
+                left: 28px;
+            }
+            #HEADLINE14 > .ladi-headline,
+            #HEADLINE15 > .ladi-headline,
+            #HEADLINE16 > .ladi-headline,
+            #HEADLINE25 > .ladi-headline,
+            #HEADLINE60 > .ladi-headline,
+            #HEADLINE69 > .ladi-headline,
+            #HEADLINE70 > .ladi-headline,
+            #HEADLINE77 > .ladi-headline,
+            #HEADLINE78 > .ladi-headline,
+            #HEADLINE82 > .ladi-headline,
+            #HEADLINE83 > .ladi-headline,
+            #HEADLINE90 > .ladi-headline,
+            #HEADLINE91 > .ladi-headline,
+            #HEADLINE94 > .ladi-headline,
+            #HEADLINE95 > .ladi-headline,
+            #HEADLINE98 > .ladi-headline,
+            #HEADLINE99 > .ladi-headline,
+            #HEADLINE110 > .ladi-headline,
+            #HEADLINE111 > .ladi-headline,
+            #HEADLINE114 > .ladi-headline,
+            #HEADLINE115 > .ladi-headline,
+            #HEADLINE126 > .ladi-headline,
+            #HEADLINE127 > .ladi-headline,
+            #HEADLINE146 > .ladi-headline,
+            #HEADLINE147 > .ladi-headline,
+            #HEADLINE150 > .ladi-headline,
+            #HEADLINE151 > .ladi-headline,
+            #HEADLINE154 > .ladi-headline,
+            #HEADLINE155 > .ladi-headline,
+            #HEADLINE158 > .ladi-headline,
+            #HEADLINE159 > .ladi-headline {
+                font-size: 18px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #HEADLINE15,
+            #HEADLINE16 {
+                width: 73px;
+            }
+            #HEADLINE15 {
+                top: 0px;
+                left: 180.687px;
+            }
+            #HEADLINE16 {
+                top: 0px;
+                left: 291.687px;
+            }
+            #HEADLINE20 > .ladi-headline,
+            #HEADLINE27 > .ladi-headline,
+            #HEADLINE29 > .ladi-headline,
+            #HEADLINE32 > .ladi-headline,
+            #HEADLINE34 > .ladi-headline,
+            #HEADLINE36 > .ladi-headline,
+            #HEADLINE38 > .ladi-headline,
+            #HEADLINE44 > .ladi-headline,
+            #HEADLINE48 > .ladi-headline,
+            #HEADLINE49 > .ladi-headline,
+            #HEADLINE51 > .ladi-headline,
+            #HEADLINE53 > .ladi-headline,
+            #HEADLINE55 > .ladi-headline {
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #HEADLINE19,
+            #HEADLINE24,
+            #HEADLINE67 {
+                width: 200px;
+            }
+            #HEADLINE19 > .ladi-headline,
+            #HEADLINE24 > .ladi-headline {
+                font-size: 30px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #IMAGE11,
+            #IMAGE11 > .ladi-image > .ladi-image-background {
+                width: 377.458px;
+                height: 425.768px;
+            }
+            #IMAGE11 > .ladi-image > .ladi-image-background {
+                background-image: url("s700x750/5da6cb07a973800e7e31908d/doc-20240117074115-dnyic.jpg");
+            }
+            #HEADLINE21 {
+                top: 42.401px;
+                left: 73.5335px;
+            }
+            #HEADLINE21 > .ladi-headline,
+            #HEADLINE26 > .ladi-headline,
+            #HEADLINE28 > .ladi-headline,
+            #HEADLINE31 > .ladi-headline,
+            #HEADLINE33 > .ladi-headline,
+            #HEADLINE35 > .ladi-headline,
+            #HEADLINE37 > .ladi-headline,
+            #HEADLINE43 > .ladi-headline,
+            #HEADLINE47 > .ladi-headline,
+            #HEADLINE50 > .ladi-headline,
+            #HEADLINE52 > .ladi-headline,
+            #HEADLINE54 > .ladi-headline,
+            #HEADLINE56 > .ladi-headline,
+            #HEADLINE58 > .ladi-headline {
+                font-size: 28px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #SHAPE6 {
+                width: 26.4665px;
+                height: 30.1579px;
+                top: 0px;
+                left: 73.5335px;
+            }
+            #SHAPE6 svg:last-child,
+            #SHAPE7 svg:last-child,
+            #SHAPE9 svg:last-child,
+            #SHAPE10 svg:last-child,
+            #SHAPE12 svg:last-child,
+            #SHAPE13 svg:last-child,
+            #SHAPE14 svg:last-child,
+            #SHAPE17 svg:last-child,
+            #SHAPE18 svg:last-child,
+            #SHAPE21 svg:last-child,
+            #SHAPE26 svg:last-child,
+            #SHAPE27 svg:last-child,
+            #SHAPE28 svg:last-child,
+            #SHAPE29 svg:last-child {
+                fill: rgb(48, 166, 220);
+            }
+            #HEADLINE22 {
+                left: 73.5335px;
+            }
+            #HEADLINE22 > .ladi-headline {
+                font-size: 20px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #LINE2 {
+                width: 100px;
+                top: 69.901px;
+                left: 0px;
+            }
+            #LINE2 > .ladi-line > .ladi-line-container,
+            #LINE1 > .ladi-line > .ladi-line-container,
+            #LINE3 > .ladi-line > .ladi-line-container,
+            #LINE4 > .ladi-line > .ladi-line-container,
+            #LINE5 > .ladi-line > .ladi-line-container,
+            #LINE6 > .ladi-line > .ladi-line-container,
+            #LINE7 > .ladi-line > .ladi-line-container,
+            #LINE10 > .ladi-line > .ladi-line-container,
+            #LINE12 > .ladi-line > .ladi-line-container,
+            #LINE13 > .ladi-line > .ladi-line-container,
+            #LINE14 > .ladi-line > .ladi-line-container,
+            #LINE15 > .ladi-line > .ladi-line-container,
+            #LINE16 > .ladi-line > .ladi-line-container,
+            #LINE17 > .ladi-line > .ladi-line-container {
+                border-top: 3px solid rgb(48, 166, 220);
+                border-right: 3px solid rgb(48, 166, 220);
+                border-bottom: 3px solid rgb(48, 166, 220);
+                border-left: 0px !important;
+            }
+            #LINE2 > .ladi-line,
+            #LINE1 > .ladi-line,
+            #LINE3 > .ladi-line,
+            #LINE4 > .ladi-line,
+            #LINE5 > .ladi-line,
+            #LINE6 > .ladi-line,
+            #LINE7 > .ladi-line,
+            #LINE10 > .ladi-line,
+            #LINE12 > .ladi-line,
+            #LINE13 > .ladi-line,
+            #LINE14 > .ladi-line,
+            #LINE15 > .ladi-line,
+            #LINE16 > .ladi-line,
+            #LINE17 > .ladi-line,
+            #LINE19 > .ladi-line {
+                width: 100%;
+            }
+            #LINE2 > .ladi-line {
+                transform: rotate(90deg);
+                padding: 8px 0px;
+            }
+            #GROUP14 {
+                width: 324px;
+                height: 100px;
+            }
+            #IMAGE12,
+            #IMAGE12 > .ladi-image > .ladi-image-background {
+                width: 100px;
+                height: 100px;
+            }
+            #IMAGE12 > .ladi-image > .ladi-image-background {
+                background-image: url("s450x450/5da6cb07a973800e7e31908d/article_author-20240117074143-exlxy.jpg");
+            }
+            #IMAGE12 > .ladi-image {
+                border-radius: 49px;
+            }
+            #HEADLINE24 {
+                top: 14px;
+                left: 124px;
+            }
+            #HEADLINE25 {
+                top: 62px;
+                left: 124px;
+            }
+            #LINE1 > .ladi-line,
+            #LINE3 > .ladi-line,
+            #LINE4 > .ladi-line,
+            #LINE5 > .ladi-line,
+            #LINE6 > .ladi-line,
+            #LINE7 > .ladi-line,
+            #LINE10 > .ladi-line,
+            #LINE12 > .ladi-line,
+            #LINE13 > .ladi-line,
+            #LINE14 > .ladi-line,
+            #LINE15 > .ladi-line,
+            #LINE16 > .ladi-line,
+            #LINE17 > .ladi-line,
+            #LINE19 > .ladi-line {
+                padding: 8px 0px;
+            }
+            #GROUP6 {
+                height: 62.56px;
+            }
+            #LINE3 {
+                top: 44.56px;
+                left: 0px;
+            }
+            #HEADLINE59 > .ladi-headline {
+                font-size: 20px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: center;
+            }
+            #BOX5 > .ladi-box {
+                border-width: 1px;
+                border-radius: 0px;
+                border-style: solid;
+                border-color: rgb(0, 0, 0);
+            }
+            #HEADLINE60 {
+                top: 15px;
+            }
+            #LINE19 > .ladi-line > .ladi-line-container {
+                border-top: 2px solid rgb(0, 0, 0);
+                border-right: 2px solid rgb(0, 0, 0);
+                border-bottom: 2px solid rgb(0, 0, 0);
+                border-left: 0px !important;
+            }
+            #FORM39 {
+                top: 51px;
+                left: 0px;
+            }
+            #FORM39 > .ladi-form {
+                font-size: 12px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+            }
+            #FORM39 .ladi-form-item {
+                padding-left: 5px;
+                padding-right: 5px;
+            }
+            #FORM39 .ladi-form-item.otp-countdown:before {
+                right: 10px;
+            }
+            #FORM39 .ladi-form-item.ladi-form-checkbox {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+            #FORM39 .ladi-form-item-container,
+            #FORM39 .ladi-form-checkout-box,
+            #FORM39 .ladi-form-checkout-bump-offer-product,
+            #FORM39 .ladi-form-label-container .ladi-form-label-item {
+                border-width: 1px;
+                border-radius: 10px;
+                border-style: solid;
+                border-color: rgb(217, 217, 217);
+            }
+            #FORM39 .ladi-form-item-container .ladi-form-item.ladi-form-quantity {
+                width: calc(100% + 1px);
+            }
+            #FORM39 .ladi-form-item-container .ladi-form-quantity .button,
+            #FORM39 .ladi-form [data-form-checkout-item="coupon_code"] .content-discount-block .placeholder i {
+                background-color: rgb(217, 217, 217);
+            }
+            #FORM39 .ladi-form [data-form-checkout-item="total_price"] .space,
+            #FORM39 .ladi-form-checkout-payment-quantity input {
+                border-color: rgb(217, 217, 217);
+            }
+            #BUTTON4 {
+                height: 40px;
+            }
+            #BUTTON4 > .ladi-button > .ladi-button-background {
+                background-image: linear-gradient(rgb(228, 64, 20), rgb(1, 162, 255));
+                background-color: initial;
+                background-size: initial;
+                background-origin: initial;
+                background-position: initial;
+                background-repeat: initial;
+                background-attachment: initial;
+                -webkit-background-clip: initial;
+            }
+            #BUTTON4 > .ladi-button {
+                border-radius: 10px;
+                box-shadow: rgb(255, 87, 87) 0px 21px 36px -15px;
+            }
+            #BUTTON_TEXT40 {
+                top: 9px;
+                left: 0px;
+            }
+            #BUTTON_TEXT40 > .ladi-headline {
+                font-size: 18px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(241, 243, 244);
+                text-transform: uppercase;
+                text-align: center;
+            }
+            #FORM_ITEM8 {
+                height: 36px;
+            }
+            #FORM_ITEM10,
+            #FORM_ITEM12 {
+                height: 35px;
+            }
+            #FORM_ITEM10 {
+                top: 0.5px;
+            }
+            #HEADLINE64 > .ladi-headline {
+                font-size: 18px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-decoration-line: underline;
+                text-align: center;
+            }
+            #HEADLINE63 {
+                width: 381px;
+            }
+            #HEADLINE63 > .ladi-headline {
+                font-size: 24px;
+                font-weight: bold;
+                line-height: 1.5;
+                color: rgb(205, 23, 23);
+                text-align: center;
+            }
+            #HEADLINE67 {
+                top: 21px;
+            }
+            #HEADLINE67 > .ladi-headline {
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(255, 255, 255);
+                text-align: left;
+            }
+            #IMAGE23,
+            #IMAGE23 > .ladi-image > .ladi-image-background,
+            #IMAGE26,
+            #IMAGE26 > .ladi-image > .ladi-image-background,
+            #IMAGE27,
+            #IMAGE27 > .ladi-image > .ladi-image-background,
+            #IMAGE29,
+            #IMAGE29 > .ladi-image > .ladi-image-background,
+            #IMAGE30,
+            #IMAGE30 > .ladi-image > .ladi-image-background,
+            #IMAGE31,
+            #IMAGE31 > .ladi-image > .ladi-image-background,
+            #IMAGE34,
+            #IMAGE34 > .ladi-image > .ladi-image-background,
+            #IMAGE35,
+            #IMAGE35 > .ladi-image > .ladi-image-background,
+            #IMAGE38,
+            #IMAGE38 > .ladi-image > .ladi-image-background,
+            #IMAGE43,
+            #IMAGE43 > .ladi-image > .ladi-image-background,
+            #IMAGE44,
+            #IMAGE44 > .ladi-image > .ladi-image-background,
+            #IMAGE45,
+            #IMAGE45 > .ladi-image > .ladi-image-background,
+            #IMAGE46,
+            #IMAGE46 > .ladi-image > .ladi-image-background {
+                width: 64px;
+                height: 64px;
+            }
+            #IMAGE23 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava01-20240117100132-jpjhc.jpg");
+            }
+            #HEADLINE68 > .ladi-headline,
+            #HEADLINE76 > .ladi-headline,
+            #HEADLINE81 > .ladi-headline,
+            #HEADLINE89 > .ladi-headline,
+            #HEADLINE93 > .ladi-headline,
+            #HEADLINE97 > .ladi-headline,
+            #HEADLINE109 > .ladi-headline,
+            #HEADLINE113 > .ladi-headline,
+            #HEADLINE125 > .ladi-headline,
+            #HEADLINE145 > .ladi-headline,
+            #HEADLINE149 > .ladi-headline,
+            #HEADLINE153 > .ladi-headline,
+            #HEADLINE157 > .ladi-headline {
+                font-size: 18px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #GROUP37,
+            #GROUP47,
+            #GROUP89,
+            #GROUP54,
+            #GROUP56,
+            #GROUP62 {
+                width: 35px;
+                height: 26px;
+            }
+            #SHAPE7,
+            #SHAPE9,
+            #SHAPE10,
+            #SHAPE12,
+            #SHAPE13,
+            #SHAPE14,
+            #SHAPE17,
+            #SHAPE18,
+            #SHAPE21,
+            #SHAPE26,
+            #SHAPE27,
+            #SHAPE28,
+            #SHAPE29 {
+                width: 15.1217px;
+                height: 16px;
+                top: 6px;
+                left: 0px;
+            }
+            #HEADLINE71,
+            #HEADLINE79,
+            #HEADLINE84,
+            #HEADLINE92,
+            #HEADLINE96,
+            #HEADLINE100 {
+                width: 17px;
+            }
+            #HEADLINE71,
+            #HEADLINE79,
+            #HEADLINE84,
+            #HEADLINE92,
+            #HEADLINE96,
+            #HEADLINE100,
+            #HEADLINE112,
+            #HEADLINE116,
+            #HEADLINE128,
+            #HEADLINE148,
+            #HEADLINE152,
+            #HEADLINE156,
+            #HEADLINE160 {
+                top: 0px;
+                left: 18px;
+            }
+            #HEADLINE71 > .ladi-headline,
+            #HEADLINE79 > .ladi-headline,
+            #HEADLINE84 > .ladi-headline,
+            #HEADLINE92 > .ladi-headline,
+            #HEADLINE96 > .ladi-headline,
+            #HEADLINE100 > .ladi-headline,
+            #HEADLINE112 > .ladi-headline,
+            #HEADLINE116 > .ladi-headline,
+            #HEADLINE128 > .ladi-headline,
+            #HEADLINE148 > .ladi-headline,
+            #HEADLINE152 > .ladi-headline,
+            #HEADLINE156 > .ladi-headline,
+            #HEADLINE160 > .ladi-headline {
+                font-size: 16px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: left;
+            }
+            #IMAGE26 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava02-20240117100132-ctfob.jpg");
+            }
+            #IMAGE27 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava11-20240117100138-wklry.jpg");
+            }
+            #IMAGE29 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava04-20240117100132-f59zo.jpg");
+            }
+            #IMAGE30 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava05-20240117100132-x5dro.jpg");
+            }
+            #IMAGE31 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava06-20240117100132-wh_q3.jpg");
+            }
+            #IMAGE34 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava07-20240117100132-3-x8t.jpg");
+            }
+            #GROUP64,
+            #GROUP90,
+            #GROUP66,
+            #GROUP72,
+            #GROUP82,
+            #GROUP84,
+            #GROUP86,
+            #GROUP88 {
+                width: 43px;
+                height: 26px;
+            }
+            #HEADLINE112,
+            #HEADLINE116,
+            #HEADLINE128,
+            #HEADLINE148,
+            #HEADLINE152,
+            #HEADLINE156,
+            #HEADLINE160 {
+                width: 25px;
+            }
+            #IMAGE35 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava08-20240117100132-rmcx3.jpg");
+            }
+            #IMAGE38 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava09-20240117100138-yu0lq.jpg");
+            }
+            #IMAGE43 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava10-20240117100138-djhn2.jpg");
+            }
+            #IMAGE44 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava03-20240117100132-mrbjz.jpg");
+            }
+            #IMAGE45 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava12-20240117100138-yz16l.jpg");
+            }
+            #IMAGE46 > .ladi-image > .ladi-image-background {
+                background-image: url("s400x400/5da6cb07a973800e7e31908d/ava13-20240117100138-ctev9.jpg");
+            }
+            #HEADLINE161 > .ladi-headline {
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(205, 23, 23);
+                text-align: center;
+            }
+            #GROUP92,
+            #BOX9 {
+                height: 38px;
+            }
+            #BOX9 > .ladi-box {
+                border-radius: 12px;
+                background-color: rgb(205, 23, 23);
+            }
+            #HEADLINE162 {
+                top: 7px;
+            }
+            #HEADLINE162 > .ladi-headline {
+                font-size: 16px;
+                font-weight: bold;
+                line-height: 1.6;
+                color: rgb(255, 255, 255);
+                text-align: center;
+            }
+            #PARAGRAPH1 > .ladi-paragraph {
+                font-size: 16px;
+                line-height: 1.6;
+                color: rgb(0, 0, 0);
+                text-align: center;
+            }
+            @media (min-width: 768px) {
+                #SECTION1 {
+                    height: 261.7px;
+                }
+                #GROUP1 {
+                    top: 15.5px;
+                    left: 32.5px;
+                }
+                #GROUP4,
+                #FORM2,
+                #FORM_ITEM5 {
+                    width: 264.07px;
+                    height: 41.3979px;
+                }
+                #GROUP4 {
+                    top: 31.8011px;
+                    left: 713.93px;
+                }
+                #BUTTON2 {
+                    width: 89.7492px;
+                    height: 41.3979px;
+                    left: 87.1604px;
+                }
+                #BUTTON_TEXT2 {
+                    top: 13.9717px;
+                }
+                #SHAPE1 {
+                    width: 26.0654px;
+                    height: 29.554px;
+                    top: 6.71937px;
+                    left: 13.0841px;
+                }
+                #GROUP23 {
+                    width: 151px;
+                    height: 45px;
+                    top: 30px;
+                    left: 1022px;
+                }
+                #SHAPE2 {
+                    width: 45px;
+                    height: 45px;
+                }
+                #HEADLINE5 {
+                    width: 99px;
+                    top: 8px;
+                    left: 52px;
+                }
+                #BOX1 {
+                    width: 2467px;
+                    height: 43px;
+                    top: 118px;
+                    left: -581px;
+                }
+                #HEADLINE6 {
+                    top: 126px;
+                    left: 48.5px;
+                }
+                #HEADLINE7 {
+                    top: 126px;
+                    left: 466.5px;
+                }
+                #HEADLINE8 {
+                    top: 125px;
+                    left: 239.5px;
+                }
+                #HEADLINE9 {
+                    top: 126px;
+                    left: 686.5px;
+                }
+                #HEADLINE10 {
+                    top: 126px;
+                    left: 882px;
+                }
+                #GROUP22 {
+                    top: 189px;
+                    left: 48.5px;
+                }
+                #SECTION7 {
+                    height: 397.7px;
+                }
+                #SECTION7 > .ladi-section-background {
+                    background-color: rgb(255, 255, 255);
+                }
+                #BOX2 {
+                    width: 1200px;
+                    height: 284.082px;
+                }
+                #IMAGE6 {
+                    height: 284.082px;
+                    left: 897.085px;
+                }
+                #IMAGE6 > .ladi-image > .ladi-image-background {
+                    height: 285.567px;
+                    background-image: url("s650x600/5da6cb07a973800e7e31908d/promo_back-20240117074104-cx-il.jpg");
+                }
+                #HEADLINE18 {
+                    width: 1025px;
+                    top: 85.3px;
+                    left: 48.5px;
+                }
+                #GROUP39 {
+                    top: 311.522px;
+                    left: 48.5px;
+                }
+                #GROUP5 {
+                    top: 32.5453px;
+                    left: 48.5px;
+                }
+                #SECTION8 {
+                    height: 746.7px;
+                }
+                #HEADLINE20 {
+                    width: 714px;
+                    top: 123.711px;
+                    left: 421.5px;
+                }
+                #HEADLINE20 > .ladi-headline,
+                #HEADLINE27 > .ladi-headline,
+                #HEADLINE29 > .ladi-headline,
+                #HEADLINE32 > .ladi-headline,
+                #HEADLINE34 > .ladi-headline,
+                #HEADLINE36 > .ladi-headline,
+                #HEADLINE38 > .ladi-headline,
+                #HEADLINE44 > .ladi-headline,
+                #HEADLINE48 > .ladi-headline,
+                #HEADLINE49 > .ladi-headline,
+                #HEADLINE51 > .ladi-headline,
+                #HEADLINE53 > .ladi-headline,
+                #HEADLINE55 > .ladi-headline,
+                #HEADLINE67 > .ladi-headline {
+                    font-size: 20px;
+                }
+                #HEADLINE19 {
+                    top: 55.711px;
+                    left: 421.5px;
+                }
+                #IMAGE11 {
+                    top: 0px;
+                    left: 0px;
+                }
+                #GROUP24 {
+                    width: 1053.53px;
+                    height: 273.401px;
+                    top: 455.299px;
+                    left: 30.4665px;
+                }
+                #HEADLINE21 {
+                    width: 980px;
+                }
+                #HEADLINE22,
+                #HEADLINE26,
+                #HEADLINE27,
+                #LINE1,
+                #GROUP6,
+                #HEADLINE28,
+                #LINE3,
+                #HEADLINE31,
+                #LINE4,
+                #HEADLINE33,
+                #LINE5,
+                #HEADLINE35,
+                #LINE6,
+                #HEADLINE37,
+                #LINE7,
+                #HEADLINE43,
+                #LINE10,
+                #HEADLINE47,
+                #LINE12,
+                #HEADLINE50,
+                #LINE13,
+                #HEADLINE52,
+                #LINE14,
+                #HEADLINE54,
+                #LINE15,
+                #HEADLINE56,
+                #LINE16,
+                #HEADLINE58,
+                #LINE17,
+                #HEADLINE59 {
+                    width: 974px;
+                }
+                #HEADLINE22 {
+                    top: 145.401px;
+                }
+                #SECTION9 {
+                    height: 1023.44px;
+                }
+                #GROUP14 {
+                    top: 24.178px;
+                    left: 109.999px;
+                }
+                #GROUP13 {
+                    width: 974px;
+                    height: 349.85px;
+                    top: 162px;
+                    left: 109.999px;
+                }
+                #HEADLINE27 {
+                    top: 125.85px;
+                }
+                #LINE1 {
+                    top: 90px;
+                }
+                #IMAGE13 {
+                    width: 753.657px;
+                    height: 481.732px;
+                    top: 541.708px;
+                    left: 223.171px;
+                }
+                #IMAGE13 > .ladi-image > .ladi-image-background {
+                    width: 876.755px;
+                    height: 481.732px;
+                    left: -52.675px;
+                    background-image: url("s1200x800/5da6cb07a973800e7e31908d/article_img01-20240117074144-hjnxe.jpg");
+                }
+                #SECTION10 {
+                    height: 870.7px;
+                }
+                #GROUP12 {
+                    width: 974px;
+                    height: 268.85px;
+                    top: 32.74px;
+                    left: 110px;
+                }
+                #HEADLINE29,
+                #HEADLINE32,
+                #HEADLINE36,
+                #HEADLINE38,
+                #HEADLINE44,
+                #HEADLINE48,
+                #HEADLINE49,
+                #HEADLINE51,
+                #HEADLINE53 {
+                    width: 923px;
+                }
+                #HEADLINE29 {
+                    top: 76.85px;
+                    left: 34px;
+                }
+                #GROUP11 {
+                    width: 974px;
+                    height: 103.85px;
+                    top: 325.74px;
+                    left: 110px;
+                }
+                #GROUP7,
+                #GROUP8,
+                #GROUP9,
+                #GROUP17 {
+                    width: 974px;
+                    height: 62.56px;
+                }
+                #LINE4,
+                #LINE5,
+                #LINE6,
+                #LINE7 {
+                    top: 44.56px;
+                }
+                #HEADLINE32 {
+                    top: 71.85px;
+                    left: 34px;
+                }
+                #IMAGE14,
+                #IMAGE14 > .ladi-image > .ladi-image-background,
+                #IMAGE15,
+                #IMAGE15 > .ladi-image > .ladi-image-background {
+                    width: 684.121px;
+                    height: 375.891px;
+                }
+                #IMAGE14 {
+                    top: 454.2px;
+                    left: 257.939px;
+                }
+                #IMAGE14 > .ladi-image > .ladi-image-background {
+                    background-image: url("s1000x700/5da6cb07a973800e7e31908d/article_img02-20240117074144-nw1pl.jpg");
+                }
+                #SECTION11 {
+                    height: 760.7px;
+                }
+                #GROUP10 {
+                    width: 974px;
+                    height: 301.56px;
+                    top: 19.04px;
+                    left: 110px;
+                }
+                #HEADLINE34 {
+                    width: 941px;
+                    top: 77.56px;
+                    left: 33px;
+                }
+                #IMAGE15 {
+                    top: 366.81px;
+                    left: 254.94px;
+                }
+                #IMAGE15 > .ladi-image > .ladi-image-background {
+                    background-image: url("s1000x700/5da6cb07a973800e7e31908d/article_img03-20240117074144-7ctls.jpg");
+                }
+                #SECTION12 {
+                    height: 1007.7px;
+                }
+                #GROUP15 {
+                    width: 974px;
+                    height: 235.56px;
+                    top: 16.34px;
+                    left: 110px;
+                }
+                #HEADLINE36 {
+                    top: 75.56px;
+                    left: 34px;
+                }
+                #GROUP16 {
+                    width: 974px;
+                    height: 234.56px;
+                    top: 278.34px;
+                    left: 110px;
+                }
+                #HEADLINE38 {
+                    top: 74.56px;
+                    left: 34px;
+                }
+                #IMAGE16,
+                #IMAGE16 > .ladi-image > .ladi-image-background {
+                    width: 684.121px;
+                    height: 447.727px;
+                }
+                #IMAGE16 {
+                    top: 534.41px;
+                    left: 254.939px;
+                }
+                #IMAGE16 > .ladi-image > .ladi-image-background {
+                    background-image: url("s1000x750/5da6cb07a973800e7e31908d/pain_5228876_835x547-m-20240117074104-vn4qz.jpg");
+                }
+                #SECTION13 {
+                    height: 1464.7px;
+                }
+                #GROUP25 {
+                    width: 974px;
+                    height: 300.56px;
+                    top: 14.29px;
+                    left: 110px;
+                }
+                #GROUP26 {
+                    width: 974px;
+                    height: 63.56px;
+                }
+                #LINE10 {
+                    top: 44.56px;
+                    left: 0px;
+                }
+                #HEADLINE44 {
+                    top: 76.56px;
+                    left: 34px;
+                }
+                #IMAGE17 {
+                    width: 783.993px;
+                    height: 335.04px;
+                    top: 325.25px;
+                    left: 431.003px;
+                }
+                #IMAGE17 > .ladi-image > .ladi-image-background {
+                    width: 783.993px;
+                    height: 335.322px;
+                    top: -3.69475px;
+                    left: -383.023px;
+                    background-image: url("s1100x650/5da6cb07a973800e7e31908d/screenshot_2-20240117114340-kd9fh.png");
+                }
+                #GROUP29 {
+                    width: 974px;
+                    height: 386.56px;
+                    top: 660.29px;
+                    left: 110px;
+                }
+                #HEADLINE48,
+                #HEADLINE49,
+                #HEADLINE51 {
+                    top: 130.56px;
+                    left: 34px;
+                }
+                #LINE12,
+                #LINE13,
+                #LINE14 {
+                    top: 98.56px;
+                }
+                #IMAGE19,
+                #IMAGE19 > .ladi-image > .ladi-image-background {
+                    width: 611.32px;
+                    height: 335.89px;
+                }
+                #IMAGE19 {
+                    top: 1102.88px;
+                    left: 291.34px;
+                }
+                #IMAGE19 > .ladi-image > .ladi-image-background {
+                    background-image: url("s950x650/5da6cb07a973800e7e31908d/article_img06-20240117074137-lsp6g.jpg");
+                }
+                #SECTION14 {
+                    height: 1025.7px;
+                }
+                #GROUP31 {
+                    width: 974px;
+                    height: 226.56px;
+                    top: 19.59px;
+                    left: 110px;
+                }
+                #GROUP32 {
+                    width: 974px;
+                    height: 194.56px;
+                    top: 303.59px;
+                    left: 110px;
+                }
+                #IMAGE20,
+                #IMAGE20 > .ladi-image > .ladi-image-background {
+                    width: 844.501px;
+                    height: 475.514px;
+                }
+                #IMAGE20 {
+                    top: 525.186px;
+                    left: 174.75px;
+                }
+                #IMAGE20 > .ladi-image > .ladi-image-background {
+                    background-image: url("s1150x800/5da6cb07a973800e7e31908d/7day-20240117074143-m1goh.png");
+                }
+                #SECTION15 {
+                    height: 1411.96px;
+                }
+                #GROUP33 {
+                    width: 977px;
+                    height: 495.56px;
+                    top: 74.11px;
+                    left: 110px;
+                }
+                #HEADLINE53,
+                #HEADLINE55 {
+                    top: 79.56px;
+                    left: 34px;
+                }
+                #HEADLINE54,
+                #HEADLINE56 {
+                    left: 3px;
+                }
+                #LINE15,
+                #LINE16 {
+                    top: 47.56px;
+                }
+                #GROUP34 {
+                    width: 977px;
+                    height: 239.56px;
+                    top: 597.11px;
+                    left: 110px;
+                }
+                #HEADLINE55 {
+                    width: 932px;
+                }
+                #GROUP35 {
+                    width: 974px;
+                    height: 115.716px;
+                    top: 878.11px;
+                    left: 111.5px;
+                }
+                #LINE17 {
+                    top: 96.7158px;
+                    left: 0px;
+                }
+                #IMAGE21 {
+                    width: 860.729px;
+                    height: 437.54px;
+                    top: 974.42px;
+                    left: 162.136px;
+                }
+                #IMAGE21 > .ladi-image > .ladi-image-background {
+                    width: 461.451px;
+                    height: 461.451px;
+                    top: -9.12634px;
+                    left: 185.949px;
+                    background-image: url("s800x800/65b9ada1883154001253a53c/jonitas-in-decor-02-20240802105516-k-yw_.png");
+                }
+                #SECTION16 {
+                    height: 589.7px;
+                }
+                #GROUP41 {
+                    width: 974px;
+                    height: 185.907px;
+                    top: 24.26px;
+                    left: 113px;
+                }
+                #HEADLINE59 {
+                    left: 0px;
+                }
+                #GROUP40,
+                #BOX5 {
+                    width: 480px;
+                    height: 145px;
+                }
+                #GROUP40 {
+                    top: 40.907px;
+                    left: 247px;
+                }
+                #HEADLINE60 {
+                    width: 454px;
+                    left: 13px;
+                }
+                #LINE19,
+                #BUTTON4,
+                #BUTTON_TEXT40,
+                #FORM_ITEM12 {
+                    width: 839px;
+                }
+                #LINE19 {
+                    top: 332.111px;
+                    left: 173px;
+                }
+                #GROUP43 {
+                    width: 840px;
+                    height: 188.889px;
+                    top: 356.111px;
+                    left: 172px;
+                }
+                #FORM39 {
+                    width: 840px;
+                    height: 137.889px;
+                }
+                #BUTTON4 {
+                    top: 97.889px;
+                    left: 1px;
+                }
+                #FORM_ITEM8 {
+                    width: 839px;
+                    left: 1px;
+                }
+                #FORM_ITEM10 {
+                    width: 413px;
+                    left: 427px;
+                }
+                #FORM_ITEM12 {
+                    top: 48.889px;
+                }
+                #HEADLINE64 {
+                    width: 200px;
+                    left: 328px;
+                }
+                #HEADLINE63 {
+                    top: 225.889px;
+                    left: 409.5px;
+                }
+                #SECTION18 {
+                    height: 563.7px;
+                }
+                #BOX7 {
+                    width: 1200px;
+                    height: 74px;
+                }
+                #HEADLINE67 {
+                    left: 45px;
+                }
+                #GROUP38 {
+                    width: 977px;
+                    height: 226.968px;
+                    top: 99.989px;
+                    left: 88px;
+                }
+                #HEADLINE68,
+                #HEADLINE81 {
+                    width: 78px;
+                }
+                #HEADLINE68,
+                #HEADLINE76,
+                #HEADLINE81,
+                #HEADLINE89,
+                #HEADLINE93,
+                #HEADLINE97,
+                #HEADLINE109,
+                #HEADLINE113,
+                #HEADLINE125,
+                #HEADLINE145,
+                #HEADLINE149,
+                #HEADLINE153,
+                #HEADLINE157 {
+                    top: 18.489px;
+                    left: 79px;
+                }
+                #HEADLINE69,
+                #HEADLINE77,
+                #HEADLINE82,
+                #HEADLINE90,
+                #HEADLINE94,
+                #HEADLINE98,
+                #HEADLINE110,
+                #HEADLINE114,
+                #HEADLINE126,
+                #HEADLINE146,
+                #HEADLINE150,
+                #HEADLINE154,
+                #HEADLINE158 {
+                    width: 98px;
+                    top: 18.489px;
+                    left: 269px;
+                }
+                #HEADLINE70,
+                #HEADLINE78,
+                #HEADLINE83,
+                #HEADLINE91,
+                #HEADLINE95,
+                #HEADLINE99,
+                #HEADLINE111,
+                #HEADLINE115,
+                #HEADLINE127,
+                #HEADLINE147,
+                #HEADLINE151,
+                #HEADLINE155,
+                #HEADLINE159 {
+                    width: 898px;
+                    top: 80px;
+                    left: 79px;
+                }
+                #GROUP37 {
+                    top: 200.968px;
+                    left: 79px;
+                }
+                #GROUP46 {
+                    width: 977px;
+                    height: 198.968px;
+                    top: 354.989px;
+                    left: 88px;
+                }
+                #HEADLINE76 {
+                    width: 126px;
+                }
+                #GROUP47 {
+                    top: 172.968px;
+                    left: 79px;
+                }
+                #SECTION19 {
+                    height: 616.989px;
+                }
+                #GROUP48,
+                #GROUP85 {
+                    width: 977px;
+                    height: 195px;
+                }
+                #GROUP48,
+                #GROUP57 {
+                    top: 18.989px;
+                    left: 88px;
+                }
+                #GROUP89,
+                #GROUP62 {
+                    top: 145.968px;
+                    left: 79px;
+                }
+                #GROUP52 {
+                    width: 977px;
+                    height: 146.968px;
+                    top: 219.989px;
+                    left: 88px;
+                }
+                #HEADLINE89,
+                #HEADLINE93 {
+                    width: 136px;
+                }
+                #GROUP54 {
+                    top: 120.968px;
+                    left: 79px;
+                }
+                #GROUP55 {
+                    width: 977px;
+                    height: 224px;
+                    top: 392.989px;
+                    left: 88px;
+                }
+                #GROUP56 {
+                    top: 174.968px;
+                    left: 79px;
+                }
+                #SECTION20 {
+                    height: 545.989px;
+                }
+                #GROUP57 {
+                    width: 977px;
+                    height: 171.968px;
+                }
+                #HEADLINE97 {
+                    width: 110px;
+                }
+                #GROUP63 {
+                    width: 977px;
+                    height: 145.968px;
+                    top: 213.989px;
+                    left: 88px;
+                }
+                #HEADLINE109,
+                #HEADLINE113,
+                #HEADLINE125,
+                #HEADLINE145,
+                #HEADLINE149,
+                #HEADLINE153,
+                #HEADLINE157 {
+                    width: 166px;
+                }
+                #GROUP64,
+                #GROUP66 {
+                    top: 119.968px;
+                    left: 79px;
+                }
+                #GROUP65 {
+                    width: 977px;
+                    height: 166px;
+                    top: 379.989px;
+                    left: 88px;
+                }
+                #SECTION21 {
+                    height: 681.7px;
+                }
+                #GROUP71,
+                #GROUP81 {
+                    width: 977px;
+                    height: 174.968px;
+                }
+                #GROUP71 {
+                    top: 15.989px;
+                    left: 88px;
+                }
+                #GROUP72,
+                #GROUP82 {
+                    top: 148.968px;
+                    left: 79px;
+                }
+                #GROUP81 {
+                    top: 208.989px;
+                    left: 88px;
+                }
+                #GROUP83 {
+                    width: 977px;
+                    height: 263.968px;
+                    top: 406.989px;
+                    left: 88px;
+                }
+                #GROUP84 {
+                    top: 237.968px;
+                    left: 79px;
+                }
+                #SECTION23 {
+                    height: 418.7px;
+                }
+                #GROUP85 {
+                    top: 18.289px;
+                    left: 88px;
+                }
+                #GROUP86,
+                #GROUP88 {
+                    top: 151.968px;
+                    left: 79px;
+                }
+                #GROUP87 {
+                    width: 977px;
+                    height: 177.968px;
+                    top: 221.289px;
+                    left: 88px;
+                }
+                #SECTION24 {
+                    height: 199.7px;
+                }
+                #HEADLINE161,
+                #GROUP92,
+                #BOX9 {
+                    width: 403px;
+                }
+                #HEADLINE161 {
+                    top: 27.522px;
+                    left: 398.5px;
+                }
+                #HEADLINE161 > .ladi-headline {
+                    font-size: 16px;
+                }
+                #GROUP92 {
+                    top: 89.022px;
+                    left: 398.5px;
+                }
+                #HEADLINE162 {
+                    width: 353px;
+                    left: 24.9685px;
+                }
+                #PARAGRAPH1 {
+                    width: 636px;
+                    top: 149.722px;
+                    left: 282px;
+                }
+            }
+            @media (max-width: 767px) {
+                #SECTION1 {
+                    height: 273.37px;
+                }
+                #GROUP1 {
+                    top: 10px;
+                    left: 22.5048px;
+                }
+                #GROUP4,
+                #FORM2,
+                #FORM_ITEM5 {
+                    width: 233.203px;
+                    height: 38.5969px;
+                }
+                #GROUP4 {
+                    top: 104px;
+                    left: 27.656px;
+                }
+                #BUTTON2 {
+                    width: 79.2585px;
+                    height: 38.5969px;
+                    left: 76.9722px;
+                }
+                #BUTTON_TEXT2 {
+                    top: 13.0264px;
+                }
+                #SHAPE1 {
+                    width: 23.0186px;
+                    height: 27.5544px;
+                    top: 6.26473px;
+                    left: 11.5547px;
+                }
+                #GROUP23 {
+                    width: 140.256px;
+                    height: 41.798px;
+                    top: 100.799px;
+                    left: 269.744px;
+                }
+                #SHAPE2 {
+                    width: 41.7981px;
+                    height: 41.798px;
+                }
+                #HEADLINE5 {
+                    width: 92px;
+                    top: 7.43076px;
+                    left: 48.3001px;
+                }
+                #BOX1 {
+                    width: 448px;
+                    height: 46.972px;
+                    top: 162.398px;
+                    left: -16px;
+                }
+                #HEADLINE6 {
+                    top: 171.384px;
+                    left: 15.5048px;
+                }
+                #HEADLINE7 {
+                    top: 171.384px;
+                    left: 165.505px;
+                }
+                #HEADLINE8 {
+                    top: 171.384px;
+                    left: 76.505px;
+                }
+                #HEADLINE9 {
+                    top: 171.384px;
+                    left: 240.505px;
+                }
+                #HEADLINE10 {
+                    top: 171.384px;
+                    left: 311.505px;
+                }
+                #GROUP22 {
+                    top: 225.37px;
+                    left: 27.6565px;
+                }
+                #SECTION7 {
+                    height: 870.776px;
+                }
+                #SECTION7 > .ladi-section-background {
+                    background-color: rgb(241, 243, 244);
+                }
+                #BOX2 {
+                    width: 420px;
+                    height: 304.082px;
+                }
+                #IMAGE6,
+                #IMAGE6 > .ladi-image > .ladi-image-background {
+                    height: 304.082px;
+                }
+                #IMAGE6 {
+                    left: 56.5425px;
+                }
+                #IMAGE6 > .ladi-image > .ladi-image-background {
+                    background-image: url("s650x650/5da6cb07a973800e7e31908d/promo_back-20240117074104-cx-il.jpg");
+                }
+                #HEADLINE18 {
+                    width: 411px;
+                    top: 328.776px;
+                    left: 8.657px;
+                }
+                #GROUP39 {
+                    top: 780.776px;
+                    left: 27.657px;
+                }
+                #GROUP5 {
+                    top: 710.776px;
+                    left: 27.657px;
+                }
+                #SECTION8 {
+                    height: 1312.17px;
+                }
+                #HEADLINE20,
+                #LINE19,
+                #PARAGRAPH1 {
+                    width: 400px;
+                }
+                #HEADLINE20 {
+                    top: 494.768px;
+                    left: 21.271px;
+                }
+                #HEADLINE20 > .ladi-headline,
+                #HEADLINE27 > .ladi-headline,
+                #HEADLINE29 > .ladi-headline,
+                #HEADLINE32 > .ladi-headline,
+                #HEADLINE34 > .ladi-headline,
+                #HEADLINE36 > .ladi-headline,
+                #HEADLINE38 > .ladi-headline,
+                #HEADLINE44 > .ladi-headline,
+                #HEADLINE48 > .ladi-headline,
+                #HEADLINE49 > .ladi-headline,
+                #HEADLINE51 > .ladi-headline,
+                #HEADLINE53 > .ladi-headline,
+                #HEADLINE55 > .ladi-headline,
+                #HEADLINE67 > .ladi-headline,
+                #HEADLINE161 > .ladi-headline {
+                    font-size: 18px;
+                }
+                #HEADLINE19 {
+                    top: 446.768px;
+                    left: 21.271px;
+                }
+                #IMAGE11 {
+                    top: 10px;
+                    left: 21.271px;
+                }
+                #GROUP24 {
+                    width: 434.534px;
+                    height: 588.401px;
+                    top: 699.768px;
+                    left: -35.8045px;
+                }
+                #HEADLINE21,
+                #HEADLINE22 {
+                    width: 361px;
+                }
+                #HEADLINE22 {
+                    top: 236.401px;
+                }
+                #SECTION9 {
+                    height: 951.527px;
+                }
+                #GROUP14 {
+                    top: 10px;
+                    left: 48px;
+                }
+                #GROUP13 {
+                    width: 387px;
+                    height: 600.85px;
+                    top: 126px;
+                    left: 15px;
+                }
+                #HEADLINE26,
+                #HEADLINE27,
+                #LINE1,
+                #LINE7,
+                #HEADLINE38,
+                #LINE10,
+                #HEADLINE49,
+                #HEADLINE50,
+                #LINE13,
+                #HEADLINE55,
+                #HEADLINE56,
+                #LINE16 {
+                    width: 387px;
+                }
+                #HEADLINE27 {
+                    top: 254.85px;
+                }
+                #LINE1 {
+                    top: 224px;
+                }
+                #IMAGE13 {
+                    width: 420px;
+                    height: 268.461px;
+                    top: 740.85px;
+                    left: 0px;
+                }
+                #IMAGE13 > .ladi-image > .ladi-image-background {
+                    width: 488.6px;
+                    height: 268.461px;
+                    left: -55.3087px;
+                    background-image: url("s800x600/5da6cb07a973800e7e31908d/article_img01-20240117074144-hjnxe.jpg");
+                }
+                #SECTION10 {
+                    height: 972.78px;
+                }
+                #GROUP12 {
+                    width: 390px;
+                    height: 419px;
+                    top: 84.78px;
+                    left: 15px;
+                }
+                #GROUP6,
+                #LINE3,
+                #HEADLINE33,
+                #LINE5,
+                #HEADLINE34 {
+                    width: 390px;
+                }
+                #HEADLINE28 {
+                    width: 362px;
+                }
+                #HEADLINE29 {
+                    width: 383px;
+                    top: 73px;
+                    left: 0px;
+                }
+                #GROUP11 {
+                    width: 388px;
+                    height: 202px;
+                    top: 521.78px;
+                    left: 15px;
+                }
+                #GROUP7 {
+                    width: 388px;
+                    height: 108px;
+                }
+                #HEADLINE31 {
+                    width: 384px;
+                }
+                #LINE4,
+                #HEADLINE44 {
+                    width: 388px;
+                }
+                #LINE4,
+                #LINE6,
+                #LINE7 {
+                    top: 90px;
+                }
+                #HEADLINE32 {
+                    width: 382px;
+                }
+                #HEADLINE32,
+                #HEADLINE34 {
+                    top: 116px;
+                    left: 0px;
+                }
+                #IMAGE14,
+                #IMAGE14 > .ladi-image > .ladi-image-background,
+                #IMAGE15,
+                #IMAGE15 > .ladi-image > .ladi-image-background,
+                #IMAGE19,
+                #IMAGE19 > .ladi-image > .ladi-image-background {
+                    width: 420px;
+                    height: 230.769px;
+                }
+                #IMAGE14 {
+                    top: 741px;
+                    left: 0px;
+                }
+                #IMAGE14 > .ladi-image > .ladi-image-background {
+                    background-image: url("s750x550/5da6cb07a973800e7e31908d/article_img02-20240117074144-nw1pl.jpg");
+                }
+                #SECTION11 {
+                    height: 790.769px;
+                }
+                #GROUP10 {
+                    width: 390px;
+                    height: 519px;
+                    top: 25px;
+                    left: 15px;
+                }
+                #GROUP8 {
+                    width: 390px;
+                    height: 106.56px;
+                }
+                #LINE5 {
+                    top: 88.56px;
+                }
+                #IMAGE15 {
+                    top: 560px;
+                    left: 0px;
+                }
+                #IMAGE15 > .ladi-image > .ladi-image-background {
+                    background-image: url("s750x550/5da6cb07a973800e7e31908d/article_img03-20240117074144-7ctls.jpg");
+                }
+                #SECTION12 {
+                    height: 1094.9px;
+                }
+                #GROUP15 {
+                    width: 385px;
+                    height: 375.56px;
+                    top: 20px;
+                    left: 15px;
+                }
+                #GROUP9 {
+                    width: 385px;
+                    height: 108px;
+                }
+                #HEADLINE35,
+                #LINE6,
+                #HEADLINE36,
+                #HEADLINE48,
+                #HEADLINE47,
+                #LINE12 {
+                    width: 385px;
+                }
+                #HEADLINE36 {
+                    top: 116.56px;
+                    left: 0px;
+                }
+                #GROUP16 {
+                    width: 387px;
+                    height: 372.56px;
+                    top: 415.56px;
+                    left: 15px;
+                }
+                #GROUP17 {
+                    width: 387px;
+                    height: 108px;
+                }
+                #HEADLINE37 {
+                    width: 378px;
+                }
+                #HEADLINE38 {
+                    top: 113.56px;
+                    left: 0px;
+                }
+                #IMAGE16,
+                #IMAGE16 > .ladi-image > .ladi-image-background {
+                    width: 420px;
+                    height: 277.78px;
+                }
+                #IMAGE16 {
+                    top: 812.12px;
+                    left: 0px;
+                }
+                #IMAGE16 > .ladi-image > .ladi-image-background {
+                    background-image: url("s750x600/5da6cb07a973800e7e31908d/pain_5228876_835x547-m-20240117074104-vn4qz.jpg");
+                }
+                #SECTION13 {
+                    height: 1795.38px;
+                }
+                #GROUP25 {
+                    width: 388.5px;
+                    height: 539.56px;
+                    top: 26px;
+                    left: 15px;
+                }
+                #GROUP26 {
+                    width: 388.5px;
+                    height: 152px;
+                }
+                #HEADLINE43 {
+                    width: 364px;
+                }
+                #LINE10 {
+                    top: 134px;
+                    left: 1.5px;
+                }
+                #HEADLINE44 {
+                    top: 165.56px;
+                    left: 0px;
+                }
+                #IMAGE17 {
+                    width: 459.909px;
+                    height: 253.332px;
+                    top: 572.56px;
+                    left: 61.0912px;
+                }
+                #IMAGE17 > .ladi-image > .ladi-image-background {
+                    width: 608.4px;
+                    height: 260.219px;
+                    top: 1px;
+                    left: -296.188px;
+                    background-image: url("s950x600/5da6cb07a973800e7e31908d/screenshot_2-20240117114340-kd9fh.png");
+                }
+                #GROUP29 {
+                    width: 385px;
+                    height: 695.56px;
+                    top: 831.892px;
+                    left: 15px;
+                }
+                #HEADLINE48 {
+                    top: 205.56px;
+                    left: 0px;
+                }
+                #LINE12,
+                #LINE14 {
+                    top: 179px;
+                }
+                #IMAGE19 {
+                    top: 1541.45px;
+                    left: 0px;
+                }
+                #IMAGE19 > .ladi-image > .ladi-image-background {
+                    background-image: url("s750x550/5da6cb07a973800e7e31908d/article_img06-20240117074137-lsp6g.jpg");
+                }
+                #SECTION14 {
+                    height: 1101.49px;
+                }
+                #GROUP31 {
+                    width: 387px;
+                    height: 413.56px;
+                    top: 6px;
+                    left: 15px;
+                }
+                #HEADLINE49 {
+                    top: 211.56px;
+                    left: 0px;
+                }
+                #LINE13 {
+                    top: 183.56px;
+                }
+                #GROUP32 {
+                    width: 386px;
+                    height: 353.56px;
+                    top: 472.56px;
+                    left: 15px;
+                }
+                #HEADLINE51,
+                #HEADLINE52,
+                #LINE14,
+                #HEADLINE53,
+                #LINE15 {
+                    width: 386px;
+                }
+                #HEADLINE51 {
+                    top: 209.56px;
+                    left: 0px;
+                }
+                #IMAGE20,
+                #IMAGE20 > .ladi-image > .ladi-image-background {
+                    width: 419.088px;
+                    height: 235.976px;
+                }
+                #IMAGE20 {
+                    top: 841.372px;
+                    left: 0px;
+                }
+                #IMAGE20 > .ladi-image > .ladi-image-background {
+                    background-image: url("s750x550/5da6cb07a973800e7e31908d/7day-20240117074143-m1goh.png");
+                }
+                #SECTION15 {
+                    height: 1798.68px;
+                }
+                #GROUP33 {
+                    width: 386px;
+                    height: 782.56px;
+                    top: 16px;
+                    left: 15px;
+                }
+                #HEADLINE53 {
+                    top: 120.56px;
+                    left: 0px;
+                }
+                #HEADLINE54,
+                #BUTTON4,
+                #BUTTON_TEXT40 {
+                    width: 381px;
+                }
+                #HEADLINE54,
+                #HEADLINE56,
+                #FORM_ITEM8 {
+                    left: 0px;
+                }
+                #LINE15 {
+                    top: 93.56px;
+                }
+                #GROUP34 {
+                    width: 387.75px;
+                    height: 423.56px;
+                    top: 821.56px;
+                    left: 15px;
+                }
+                #HEADLINE55 {
+                    top: 164.56px;
+                    left: 0.75px;
+                }
+                #LINE16 {
+                    top: 134px;
+                }
+                #GROUP35 {
+                    width: 389.5px;
+                    height: 247.56px;
+                    top: 1269.12px;
+                    left: 15px;
+                }
+                #HEADLINE58 {
+                    width: 374px;
+                }
+                #LINE17 {
+                    width: 389px;
+                    top: 229.56px;
+                    left: 0.5px;
+                }
+                #IMAGE21 {
+                    width: 544.915px;
+                    height: 277px;
+                    top: 1510.68px;
+                    left: 73px;
+                }
+                #IMAGE21 > .ladi-image > .ladi-image-background {
+                    width: 291.53px;
+                    height: 291.529px;
+                    top: 0px;
+                    left: 0px;
+                    background-image: url("s600x600/65b9ada1883154001253a53c/jonitas-in-decor-02-20240802105516-k-yw_.png");
+                }
+                #SECTION16 {
+                    height: 688.407px;
+                }
+                #GROUP41 {
+                    width: 389px;
+                    height: 305.907px;
+                    top: 10px;
+                    left: 20px;
+                }
+                #HEADLINE59 {
+                    width: 253px;
+                    left: 63.5px;
+                }
+                #GROUP40,
+                #BOX5 {
+                    width: 389px;
+                    height: 197px;
+                }
+                #GROUP40 {
+                    top: 108.907px;
+                    left: 0px;
+                }
+                #HEADLINE60 {
+                    width: 368px;
+                    left: 10.5354px;
+                }
+                #LINE19 {
+                    top: 432.907px;
+                    left: 10px;
+                }
+                #GROUP43 {
+                    width: 381px;
+                    height: 190.251px;
+                    top: 457.907px;
+                    left: 20px;
+                }
+                #FORM39 {
+                    width: 381px;
+                    height: 139.251px;
+                }
+                #BUTTON4 {
+                    top: 99.251px;
+                    left: 0px;
+                }
+                #FORM_ITEM8 {
+                    width: 184.824px;
+                }
+                #FORM_ITEM10 {
+                    width: 187.548px;
+                    left: 193.452px;
+                }
+                #FORM_ITEM12 {
+                    width: 380px;
+                    top: 49.251px;
+                }
+                #HEADLINE64 {
+                    width: 121px;
+                    left: 130px;
+                }
+                #HEADLINE63 {
+                    top: 355.907px;
+                    left: 24px;
+                }
+                #SECTION18 {
+                    height: 944.113px;
+                }
+                #BOX7 {
+                    width: 420px;
+                    height: 64px;
+                }
+                #HEADLINE67 {
+                    left: 20px;
+                }
+                #GROUP38 {
+                    width: 367px;
+                    height: 407.968px;
+                    top: 85px;
+                    left: 20px;
+                }
+                #HEADLINE68,
+                #HEADLINE76,
+                #HEADLINE81,
+                #HEADLINE89,
+                #HEADLINE93,
+                #HEADLINE97,
+                #HEADLINE109,
+                #HEADLINE113,
+                #HEADLINE125,
+                #HEADLINE145,
+                #HEADLINE149,
+                #HEADLINE153,
+                #HEADLINE157 {
+                    width: 200px;
+                    top: 17px;
+                    left: 75px;
+                }
+                #HEADLINE69,
+                #HEADLINE77,
+                #HEADLINE82,
+                #HEADLINE90,
+                #HEADLINE94,
+                #HEADLINE98,
+                #HEADLINE110,
+                #HEADLINE114,
+                #HEADLINE126,
+                #HEADLINE146,
+                #HEADLINE150,
+                #HEADLINE154,
+                #HEADLINE158 {
+                    width: 117px;
+                    top: 17.5px;
+                    left: 250px;
+                }
+                #HEADLINE70,
+                #HEADLINE78,
+                #HEADLINE83,
+                #HEADLINE91,
+                #HEADLINE95,
+                #HEADLINE99,
+                #HEADLINE111,
+                #HEADLINE115,
+                #HEADLINE127,
+                #HEADLINE147,
+                #HEADLINE151,
+                #HEADLINE155,
+                #HEADLINE159 {
+                    width: 292px;
+                    top: 81px;
+                    left: 75px;
+                }
+                #GROUP37 {
+                    top: 381.968px;
+                    left: 75px;
+                }
+                #GROUP46 {
+                    width: 367px;
+                    height: 384.968px;
+                    top: 525.968px;
+                    left: 26.5px;
+                }
+                #GROUP47 {
+                    top: 358.968px;
+                    left: 75px;
+                }
+                #SECTION19 {
+                    height: 943.08px;
+                }
+                #GROUP48,
+                #GROUP85 {
+                    width: 367px;
+                    height: 283px;
+                }
+                #GROUP48,
+                #GROUP57 {
+                    top: 0px;
+                    left: 20px;
+                }
+                #GROUP89 {
+                    top: 241.968px;
+                    left: 75px;
+                }
+                #GROUP52 {
+                    width: 367px;
+                    height: 183.968px;
+                    top: 303.968px;
+                    left: 26.5px;
+                }
+                #GROUP54,
+                #GROUP66 {
+                    top: 157.968px;
+                    left: 75px;
+                }
+                #GROUP55 {
+                    width: 367px;
+                    height: 398px;
+                    top: 529.936px;
+                    left: 26.5px;
+                }
+                #GROUP56 {
+                    top: 353.968px;
+                    left: 75px;
+                }
+                #SECTION20 {
+                    height: 756.08px;
+                }
+                #GROUP57 {
+                    width: 367px;
+                    height: 301.968px;
+                }
+                #GROUP62 {
+                    top: 275.968px;
+                    left: 75px;
+                }
+                #GROUP63 {
+                    width: 367px;
+                    height: 181.968px;
+                    top: 327.968px;
+                    left: 26.5px;
+                }
+                #GROUP64 {
+                    top: 155.968px;
+                    left: 75px;
+                }
+                #GROUP65 {
+                    width: 367px;
+                    height: 196px;
+                    top: 548.936px;
+                    left: 26.5px;
+                }
+                #SECTION21 {
+                    height: 1108.9px;
+                }
+                #GROUP71 {
+                    width: 367px;
+                    height: 246.968px;
+                }
+                #GROUP71,
+                #GROUP85 {
+                    top: 10px;
+                    left: 26.5px;
+                }
+                #GROUP72 {
+                    top: 220.968px;
+                    left: 75px;
+                }
+                #GROUP81 {
+                    width: 367px;
+                    height: 233.968px;
+                    top: 278.968px;
+                    left: 26.5px;
+                }
+                #GROUP82 {
+                    top: 207.968px;
+                    left: 75px;
+                }
+                #GROUP83 {
+                    width: 367px;
+                    height: 531.968px;
+                    top: 556.936px;
+                    left: 26.5px;
+                }
+                #GROUP84 {
+                    top: 505.968px;
+                    left: 75px;
+                }
+                #SECTION23 {
+                    height: 572.936px;
+                }
+                #GROUP86 {
+                    top: 244.968px;
+                    left: 75px;
+                }
+                #GROUP87 {
+                    width: 367px;
+                    height: 236.984px;
+                    top: 309px;
+                    left: 26.5px;
+                }
+                #GROUP88 {
+                    top: 210.984px;
+                    left: 75px;
+                }
+                #SECTION24 {
+                    height: 225px;
+                }
+                #HEADLINE161 {
+                    width: 335px;
+                    top: 21px;
+                    left: 42.5px;
+                }
+                #GROUP92,
+                #BOX9 {
+                    width: 404px;
+                }
+                #GROUP92 {
+                    top: 92px;
+                    left: 8px;
+                }
+                #HEADLINE162 {
+                    width: 354px;
+                    left: 25.0304px;
+                }
+                #PARAGRAPH1 {
+                    top: 156px;
+                    left: 10px;
+                }
+            }
